@@ -49,13 +49,17 @@ One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+![screen shot 2](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/a623c132-3371-4b8e-b321-eb707ad5a405)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
@@ -70,12 +74,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | ok | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | ok | |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | ok| |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | ok | |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | ok  | |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | ok | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
