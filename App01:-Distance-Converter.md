@@ -78,9 +78,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 01 | Miles to Feet | miles = 2.0 | 10560 | ok | |
 | 02 | Feet to Miles | feet = 10560 | 2.0 | ok | |
 | 03 | Miles to Metres | metres = 2.0 | 3218.69 | ok| |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 | ok | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 | ok  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 | ok | |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | ok | had to add a equation into the coding for it to process the result |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | ok  | had to add a equation into the coding for it to process the result |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | ok | had to add a equation into the coding for it to process the result |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
