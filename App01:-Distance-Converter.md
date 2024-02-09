@@ -91,8 +91,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. One limitation I found was that all the calculations was outputting just 0 so i had to add more equations into the coding so it out putted the right answer.
+2. 
+3. 
+4. 
+5. 
