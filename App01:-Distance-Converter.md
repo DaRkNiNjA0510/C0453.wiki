@@ -61,6 +61,8 @@ and the system display a sensible error message and prompts the user again.
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 
+![screenshot 3](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/6daefa96-b01f-404a-903d-086b3c8cef20)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
