@@ -70,9 +70,10 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+# Testing of Distance Calculator 
 
-*This screen shot needs replacing by the students own unit testing*
+![Distance Calculator 4](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/6ed24eb2-be17-408f-b44b-d4cb316517e0)
+
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
