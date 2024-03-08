@@ -100,6 +100,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 3. Another Limitation that I found is that sometimes making little changes with in the coding sometimes causes a lot more errors then I anticipated so I decided to keep with the coding with provided in the lesson videos provided.
 
-4.One Extension I could think off is possibly think off is something that would help people who are a novice to C# Coding in general (Myself being one).
+4. One Extension I could think off is possibly think off is something that would help people who are a novice to C# Coding in general (Myself being one).
  
 5. Another Extension I could think off is that if there any error that has occurred when coding you have like an option to put the coding into like a error checking extension to see how to overcome the error and making life easier then having to search the internet to find a workaround
