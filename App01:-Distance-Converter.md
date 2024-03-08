@@ -78,9 +78,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 | ok | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 | ok | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 | ok| |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | ok | Working as intended |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | ok | Working as intended |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | ok| Working as intended |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 | ok | had to add a equation into the coding for it to process the result |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 | ok  | had to add a equation into the coding for it to process the result |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 | ok | had to add a equation into the coding for it to process the result |
@@ -93,9 +93,13 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. One limitation I found was that all the calculations was outputting just 0 so i had to add more equations into the coding so it out putted the right answer.
-2. 
+
+1. One limitation I found was that all the calculations was outputting just 0 so I had to add more equations into the coding so it out putted the right answer.
+
+2. Another limitation with this is there's no display of the error message when inputting data incorrectly
+
 3. 
-4. 
+
+4.
+ 
 5. 
