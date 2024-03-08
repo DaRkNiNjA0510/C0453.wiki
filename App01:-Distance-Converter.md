@@ -88,18 +88,18 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error | preforms the error but then crashes |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error | preforms the error but then crashes |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error | preforms the error but then crashes |
 
 ## Evaluation
 
 1. One limitation I found was that all the calculations was outputting just 0 so I had to add more equations into the coding so it out putted the right answer.
 
-2. Another limitation with this is there's no display of the error message when inputting data incorrectly
+2. Another limitation with this is there's no display of the error message when inputting data incorrectly, the program just crashes and an error is displayed with the coding.
 
-3. 
+3. Another Limitation that I found is that sometimes making little changes with in the coding sometimes causes a lot more errors then I anticipated so I decided to keep with the coding with provided in the lesson videos provided.
 
-4.
+4.One Extension I could think off is possibly think off is something that would help people who are a novice to C# Coding in general (Myself being one).
  
-5. 
+5. Another Extension I could think off is that if there any error that has occurred when coding you have like an option to put the coding into like a error checking extension to see how to overcome the error and making life easier then having to search the internet to find a workaround
