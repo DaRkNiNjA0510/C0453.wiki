@@ -42,7 +42,8 @@ Only one of the the following features is required to achieve an outstanding app
 
 
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Screenshot 2024-03-08 102325](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/07fdcd96-d75e-49ca-a4cb-8d730d76dc5b)
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
