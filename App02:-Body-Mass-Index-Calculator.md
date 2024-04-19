@@ -49,7 +49,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should add a full class diagram here*
 ## Testing
 ### Console Screen Shots
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
+
 1. Starting the Application
 2. Inputting values
 3. Outputting results
@@ -88,8 +88,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Without further guidance of how to add the BAME Coding into the code I would of been unable to add it in
+ 
+2. After finishing coding from the included video I started having conflictions with different codes and it took me a while to correct the conflictions and everything is working as intended
+
+3. Sometimes when I was running some tests within the program.cs file I ran into some errors where the code didn't function as intended so I had to add a layer of code to bypass the selection section of coding and it went straight into the BMI coding
+ 
+4.
+ 
+5. 
