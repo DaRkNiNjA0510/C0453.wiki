@@ -55,10 +55,15 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 
-## Screen Sho
-<img width="376" alt="pygame_windiw_f0d9cee4a6" src="https://github.com/DaRkNiNjA0510/C0453/assets/113191079/74bba566-2c55-49e9-818d-9ef29526e7db">
-![Added assets and optimzation](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/524bb7f4-c38c-4de0-b65e-d200f77aca93)
-![added projectiles](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/cb4ec5ef-c632-40c7-a515-ecc52ff4292f)
+## Screenshots
+<img width="376" alt="pygame_windiw_f0d9cee4a6" src="https://github.com/DaRkNiNjA0510/C0453/assets/113191079/57bd54aa-f95d-4fa6-a88e-a50efb9a338b">
+
+![Added assets and optimzation](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/b20a0659-64fd-4b00-8a01-0ee262bfcee1)
+
+![added projectiles](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/d70b40fb-d5d4-4aa9-9f34-5957c755a228)
+
+![end](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/08396d51-f0e9-40cf-9733-c80e4049a414)
+
 
 *A live demonstration or video of winning the game*
 *A live demonstration or video example of loosing the game*
