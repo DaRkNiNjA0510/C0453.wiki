@@ -41,8 +41,11 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+
+1. One limitaton i ran into was the coding from the tutorial video from the wiki ended up having its testing phase done in the web version and i did not have all the web coding fully built so i had to make a work around by adding a menu for the console based testing side of this app
+
+2. Another limitation there was parts of the coding i was missing although i had gone though the video fully i had to ask for some help on where i was missing code
+
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
