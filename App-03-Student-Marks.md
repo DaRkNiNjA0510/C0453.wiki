@@ -46,6 +46,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 2. Another limitation there was parts of the coding i was missing although i had gone though the video fully i had to ask for some help on where i was missing code
 
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. With using the Built in Helper that cause with the assignment it did help with easing workflow when it came to coding
+
+4. One improvement i can think off is there being a console based testing code incase the web based version is having issues
+
+5. Last Limitation i ran to was during the coding process i was missing bits of code where it the user could add names or the names would show up with already implemented coding
