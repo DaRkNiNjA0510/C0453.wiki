@@ -53,9 +53,14 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. One Limitation i can think of is i was trying to add extra code after i built the inital structure of the code and i kept running into errors with trying to add some extra options for the application
+
+2. An improvement i have found that designing this application went smoother then when i was designing the other applications 
+
+3. Another Limitation i did find that was my limited knowleage in C# Coding i was unable to find errors unless i had someone else to look though it and spot the errors
+
+4. The Console Helper Extension that came with the assignment did deffiently help me understand C# more and i feel like i didnt make quite as meny errors this time round 
+
+5. Due to my limited knowleage on C# i felt like i may have relaied on the console helper a little to much instead of problem solving myself
 
