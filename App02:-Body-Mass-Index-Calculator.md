@@ -47,9 +47,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Activity Diagram](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/1fa2cae9-6281-4508-9bd3-1fa8fbcf3c78)
 
 ### UML Class Diagram
-*The student should add a full class diagram here*
+
 ## Testing
 ### Console Screen Shots
+![UML Class Diagram](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/6386aad8-8fb7-4290-a42a-ee1484543ce2)
 
 1. Starting the Application
 2. Inputting values
