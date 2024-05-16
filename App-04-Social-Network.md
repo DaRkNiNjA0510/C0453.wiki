@@ -33,8 +33,8 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram 
-*to be replaced by the student*      
-[Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
+
+![App 04 Use Case Diagram](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/8bfb9535-f40f-472f-b853-10be91d6bc31)
 
 ### UML: Class Diagram
 
