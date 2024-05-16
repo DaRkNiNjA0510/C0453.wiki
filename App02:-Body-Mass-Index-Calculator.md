@@ -97,6 +97,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 3. Sometimes when I was running some tests within the program.cs file I ran into some errors where the code didn't function as intended so I had to add a layer of code to bypass the selection section of coding and it went straight into the BMI coding
  
-4.
+4. although i followed the video tutorial i could not get the Web side of the testing working as intended so i reverted back to the console based application testing for obtaining testing screenshots
  
-5. 
+5. the built in helper that came with the assignment did help me understand what section of code was needed in certain areas and help clear up some errors i missed or accidentally made
