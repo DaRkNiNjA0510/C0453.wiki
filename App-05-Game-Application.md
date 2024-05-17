@@ -70,8 +70,13 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+
+1. One limitation I have ran into when developing this application was I never used python coding language and Pygames itself so it was a new experience for me and with being on a time limit I didn't have a lot of time to understand everything 
+
+2. Although I was new to python coding language and pygames itself I didnt feel as overwhelmed with trying to learn the coding language compared to learning C#
+
+3. After building my inital code struture i noticed there were some error in my coding in terms of inputting the wrong file format for my assets that i haved used in the game coding structure
+
 4. Improvement, Extension or limitation
+
 5. Improvement, Extension or limitation
