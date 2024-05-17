@@ -77,6 +77,6 @@ The game must be based on an Object-Oriented approach using at least three class
 
 3. After building my inital code struture i noticed there were some error in my coding in terms of inputting the wrong file format for my assets that i haved used in the game coding structure
 
-4. Improvement, Extension or limitation
+4. one possible improvement i can think off is there an instruction of adding the ConsoleHelper into the python coding so it would of helped me understand the coding better and help with my workflow 
 
-5. Improvement, Extension or limitation
+5. one extention i could think off is that there was a console helper version but for python coding i felt like something like that would of been helpful for understand python better and help with workflow
