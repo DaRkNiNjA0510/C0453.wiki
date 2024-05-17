@@ -8,4 +8,4 @@ A paragraph of your interests in computing and why you enrolled in your course
 2. [App02: BMI Calculator](https://github.com/DaRkNiNjA0510/C0453/wiki/App02:-Body-Mass-Index-Calculator)   
 3. [App03: Student Marks](https://github.com/DaRkNiNjA0510/C0453/wiki/App-03-Student-Marks)   
 4. [App04: Social Network](https://github.com/DaRkNiNjA0510/C0453/wiki/App-04-Social-Network)
-5. [App05: RPS Game](https://github.com/DaRkNiNjA0510/C0453/tree/master/ConsoleAppProject/App05)
+5. [App05: RPS Game](https://github.com/DaRkNiNjA0510/C0453/wiki/App-05-Game-Application)
