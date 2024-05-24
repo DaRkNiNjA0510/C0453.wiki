@@ -48,8 +48,7 @@ The user can:-
 
 ![Screenshot 2024-05-03 104552](https://github.com/DaRkNiNjA0510/C0453/assets/113191079/8fbad98e-93a3-47f8-b4a0-7a60cd1b0e0c)
 
-### Black Box Testing
-*NONE*
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
